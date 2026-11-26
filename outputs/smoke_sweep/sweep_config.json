@@ -1,0 +1,50 @@
+{
+  "base": {
+    "n": 24,
+    "alpha": 0.4,
+    "days": 6,
+    "burn_days": 3,
+    "seed": 2026,
+    "dt_minutes": 1.0,
+    "outings_per_day": 2.0,
+    "baseline_fraction": 0.15,
+    "baseline_start_hour": 6.0,
+    "baseline_end_hour": 23.0,
+    "morning_hour": 7.5,
+    "evening_hour": 18.0,
+    "peak_sigma_minutes": 60.0,
+    "morning_weight": 0.5,
+    "mean_steps": 24,
+    "steps_cv": 0.35,
+    "min_steps": 8,
+    "max_steps": 60,
+    "tau_hours": 4.0,
+    "beta": 4.0,
+    "lambda0_per_minute": 0.05,
+    "scent_half_saturation": 0.25,
+    "bladder_capacity": 1.0,
+    "refill_per_day": 1.0,
+    "mark_fraction_a": 2.0,
+    "mark_fraction_b": 6.0,
+    "mark_at_home": false,
+    "sample_minutes": 60.0,
+    "hotspot_fraction": 0.01,
+    "hotspot_min_scent": 0.05
+  },
+  "taus": [
+    0.5,
+    4.0
+  ],
+  "betas": [
+    0.0,
+    8.0
+  ],
+  "baselines": [
+    0.0,
+    0.2
+  ],
+  "seeds": [
+    11,
+    22
+  ]
+}

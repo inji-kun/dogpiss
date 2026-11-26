@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dog-hotspots"
+version = "0.1.0"
+description = "Reproducible finite-lattice agent model of dog scent marking, memory, and hotspot emergence."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Bhasi Nair", email = "bhasinair@gmail.com" },
+]
+keywords = ["agent-based-model", "statistical-physics", "scent-marking", "hotspots", "simulation"]
+dependencies = [
+    "numpy>=1.24,<3",
+    "matplotlib>=3.7,<4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+dog-hotspots = "dog_hotspots.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/inji-kun/dogpiss"
+Repository = "https://github.com/inji-kun/dogpiss"
+Issues = "https://github.com/inji-kun/dogpiss/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

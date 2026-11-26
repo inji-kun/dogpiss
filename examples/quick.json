@@ -1,0 +1,10 @@
+{
+  "n": 24,
+  "alpha": 0.4,
+  "days": 6,
+  "burn_days": 3,
+  "mean_steps": 24,
+  "min_steps": 8,
+  "max_steps": 60,
+  "seed": 2026
+}
